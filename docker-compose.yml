@@ -1,5 +1,5 @@
 services:
-  db:
+  database:
     image: postgres:17
     environment:
       POSTGRES_USER: admin
@@ -8,8 +8,7 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - corcoiote_data:/var/lib/postgresql/data
+      - corcoiote_data:\var\lib\postgresql\data
 
 volumes:
   corcoiote_data:
-  
